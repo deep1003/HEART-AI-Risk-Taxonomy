@@ -70,7 +70,7 @@
 
   async function load(){
     try{
-      const response=await fetch('data/scale_law_diagnostics.json?v=classification-20261026');
+      const response=await fetch('archive/20261026/data/scale_law_diagnostics.json?v=final-592-20261112');
       if(!response.ok)throw new Error('Diagnostics data could not be loaded.');
       data=await response.json();
       document.getElementById('node-count').textContent=data.node_count.toLocaleString();

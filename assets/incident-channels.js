@@ -159,7 +159,7 @@
     box.scrollTop=0;
   }
   async function incidentData(channel){
-    if(!incidentCache.has(channel))incidentCache.set(channel,fetch(`data/incidents/channels/incidents-${channel}.json?v=classification-20261026`).then(r=>{if(!r.ok)throw new Error('Incident records unavailable');return r.json();}).catch(error=>{incidentCache.delete(channel);throw error;}));
+    if(!incidentCache.has(channel))incidentCache.set(channel,fetch(`data/incidents/channels/incidents-${channel}.json?v=final-592-20261112`).then(r=>{if(!r.ok)throw new Error('Incident records unavailable');return r.json();}).catch(error=>{incidentCache.delete(channel);throw error;}));
     return incidentCache.get(channel);
   }
   async function renderSelection(){
@@ -229,19 +229,19 @@
       renderYearNavigation(channel);
       renderGraph(channel);
     }
-    byId('incident-network-metrics').innerHTML=`<table><caption>Full-network metrics used in the paper</caption><thead><tr><th>Channel</th><th>Cards</th><th>Ties</th><th>Cross-domain ties</th><th>Permutation O/E</th><th>Domain assortativity</th></tr></thead><tbody>${['AIM','AIID'].map(ch=>{const c=data.channels[ch];return `<tr><td>${ch}</td><td>${fmt(c.node_count)}</td><td>${fmt(c.edge_count)}</td><td>${percent(c.cross_edge_rate)}</td><td>${c.permutation_OE.toFixed(2)}</td><td>${c.assortativity.toFixed(2)}</td></tr>`;}).join('')}</tbody></table>`;
+    byId('incident-network-metrics').innerHTML=`<table><caption>Current reconciled network metrics</caption><thead><tr><th>Channel</th><th>Cards</th><th>Ties</th><th>Cross-domain ties</th><th>Permutation O/E</th><th>Domain assortativity</th></tr></thead><tbody>${['AIM','AIID'].map(ch=>{const c=data.channels[ch];return `<tr><td>${ch}</td><td>${fmt(c.node_count)}</td><td>${fmt(c.edge_count)}</td><td>${percent(c.cross_edge_rate)}</td><td>${Number.isFinite(c.permutation_OE)?c.permutation_OE.toFixed(2):'n/a'}</td><td>${Number.isFinite(c.assortativity)?c.assortativity.toFixed(2):'n/a'}</td></tr>`;}).join('')}</tbody></table>`;
     byId('incident-data-table').innerHTML=`<table><caption>All activated cards by channel, ordered by observed incident count</caption><thead><tr><th>Channel</th><th>Card ID</th><th>Risk name</th><th>Domain</th><th>Observed incident count</th><th>Degree</th></tr></thead><tbody>${['AIM','AIID'].flatMap(ch=>[...data.channels[ch].nodes].sort((a,b)=>b.activations-a.activations||a.id.localeCompare(b.id)).map(n=>`<tr><td>${ch}</td><td><code>${escape(n.id)}</code></td><td>${escape(n.name)}</td><td>${escape(domainNames[n.domain])}</td><td>${fmt(n.activations)}</td><td>${fmt(n.degree)}</td></tr>`)).join('')}</tbody></table>`;
   }
   async function start(){
     try{
-      const response=await fetch('data/incidents/channels/networks.json?v=classification-20261026');
+      const response=await fetch('data/incidents/channels/networks.json?v=final-592-20261112');
       if(!response.ok)throw new Error('Network data unavailable');data=await response.json();
-      const colorResponse=await fetch('data/semantic_space.json?v=classification-20261026');
+      const colorResponse=await fetch('data/semantic_space.json?v=final-592-20261112');
       if(!colorResponse.ok)throw new Error('AI risk space colors unavailable');
       const colorSource=await colorResponse.json();
       for(const point of colorSource.points)cardColors.set(point.id,point.color);
       data.domain_colors=colorSource.l1_colors;
-      const yearlyResponse=await fetch('data/incidents/channels/years.json?v=classification-20261026');
+      const yearlyResponse=await fetch('data/incidents/channels/years.json?v=final-592-20261112');
       if(!yearlyResponse.ok)throw new Error('Annual network data unavailable');annualData=await yearlyResponse.json();
       for(const meta of Object.values(annualData))for(const c of Object.values(meta.years))for(const n of c.nodes)n.color=domainColor(n);
       data.max_activations=Math.max(...Object.values(data.channels).flatMap(c=>c.nodes.map(n=>n.activations)));

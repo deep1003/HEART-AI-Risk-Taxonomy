@@ -63,7 +63,7 @@
       const swatches = clusters.map(cluster => `<i style="background:${escape(cluster.color)}"></i>`).join('');
       return `<li><div><strong>${escape(members[0]?.L1_Name_en)}</strong><span>${members.length} risks</span></div><div class="overview-swatches" aria-hidden="true">${swatches}</div></li>`;
     }).join('');
-    get('semantic-card-content').innerHTML = `<h2 id="semantic-card-title">Risk space overview</h2><p class="overview-total">${cards.length}<span>L4 risk cards</span></p><ul class="overview-domains">${domains}</ul><section class="detail-section"><h3>Network legend</h3><dl class="overview-legend"><dt>Color</dt><dd>L1 domains and L3 semantic shades</dd><dt>Node size</dt><dd>Weighted degree</dd><dt>Connections</dt><dd>Semantic similarity between risks</dd></dl></section>`;
+    get('semantic-card-content').innerHTML = `<h2 id="semantic-card-title">Risk space overview</h2><p class="overview-total">${cards.length}<span>L4 risk cards</span></p><ul class="overview-domains">${domains}</ul><section class="detail-section"><h3>Network legend</h3><dl class="overview-legend"><dt>Color</dt><dd>L1 domains and L3 semantic shades</dd><dt>Node size</dt><dd>Weighted degree</dd><dt>Connections</dt><dd>Preserved semantic relationships</dd></dl><p class="source-note">Prior positions and semantic links are retained through ID reconciliation. Cards without prior embeddings use category layout anchors.</p></section>`;
     get('semantic-card-close').hidden = true;
     get('semantic-card-detail').scrollTop = 0;
   }
@@ -129,7 +129,7 @@
     get('semantic-status').textContent = 'Loading the AI risk space…';
     loading = true;
     try {
-      const [spaceResponse, cardResponse, referenceResponse] = await Promise.all([fetch('data/semantic_space.json?v=classification-20261026'), fetch('data/heart_l4_risk_cards.json?v=classification-20261026'), fetch('data/filter_references.json?v=classification-20261026')]);
+      const [spaceResponse, cardResponse, referenceResponse] = await Promise.all([fetch('data/semantic_space.json?v=final-592-20261112'), fetch('data/heart_l4_risk_cards.json?v=final-592-20261112'), fetch('data/filter_references.json?v=final-592-20261112')]);
       if (!spaceResponse.ok || !cardResponse.ok || !referenceResponse.ok) throw new Error('The AI risk space data or references could not be loaded.');
       referenceCatalog = await referenceResponse.json();
       const cardText = await cardResponse.text();

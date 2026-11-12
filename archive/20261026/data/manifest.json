@@ -1,0 +1,33 @@
+{
+  "dataset_name": "HEART L4 Risk Card Dataset",
+  "taxonomy_name": "HEART: Hybrid Evidence-based AI Risk Taxonomy",
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-10-19T05:24:17+00:00",
+  "card_count": 622,
+  "l3_count": 55,
+  "domain_counts": {
+    "General AI": 491,
+    "Agentic AI": 67,
+    "Physical AI": 64
+  },
+  "language": "English primary with Korean parallel fields",
+  "probability_status": "Reserved field; values intentionally blank",
+  "severity_status": "Reserved field; values intentionally blank",
+  "human_review_workflow_included": false,
+  "evidence_coverage": {
+    "references": 622,
+    "urls": 622,
+    "direct_quotes": 622
+  },
+  "files": {
+    "csv": {
+      "path": "heart_l4_risk_cards.csv",
+      "sha256": "e32bf430db2a7f4440e57257aece6f3b1bc7c6ac9a7d174e5c386439b936b454"
+    },
+    "json": {
+      "path": "heart_l4_risk_cards.json",
+      "sha256": "a019eb99082a9c760cf2400c8abcf67fc8a94241c7e3cb255367d3eb2c6f550b"
+    }
+  },
+  "classification_corrected_at": "2026-10-26"
+}

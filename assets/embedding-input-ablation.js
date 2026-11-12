@@ -1,7 +1,7 @@
 (async()=>{
   const [metrics,comparisons]=await Promise.all([
-    fetch('data/embedding_input_ablation_metrics.json').then(r=>r.json()),
-    fetch('data/embedding_input_ablation_comparisons.json').then(r=>r.json())
+    fetch('archive/20261026/data/embedding_input_ablation_metrics.json').then(r=>r.json()),
+    fetch('archive/20261026/data/embedding_input_ablation_comparisons.json').then(r=>r.json())
   ]);
   const NS='http://www.w3.org/2000/svg';
   const el=(name,attrs={},text='')=>{const n=document.createElementNS(NS,name);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(text)n.textContent=text;return n};

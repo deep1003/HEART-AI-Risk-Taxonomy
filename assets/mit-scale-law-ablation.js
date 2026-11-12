@@ -73,7 +73,7 @@
 
   async function load(){
     try{
-      const response=await fetch('data/mit_scale_law_ablation.json?v=20261021');
+      const response=await fetch('archive/20261026/data/mit_scale_law_ablation.json?v=20261021');
       if(!response.ok)throw new Error('MIT ablation data could not be loaded.');
       data=await response.json();
       domains=Object.keys(data.domain_counts).sort((a,b)=>data.domain_counts[b]-data.domain_counts[a]||a.localeCompare(b));

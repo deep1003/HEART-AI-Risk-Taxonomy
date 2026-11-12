@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-10-21",
+  "analytical_grain": {
+    "source_records": "one row per source record",
+    "canonical_incidents": "AIID identity is canonical when exact ID linkage exists; MIT is an AIID enrichment",
+    "mapping_edges": "one row per incident-card candidate; five per event, top three flagged"
+  },
+  "sources": [
+    {
+      "name": "OECD AI Incidents Monitor",
+      "url": "https://oecd.ai/en/incidents",
+      "snapshot": "2026-08-24",
+      "selection": "AI incident only; AI hazards excluded",
+      "license_note": "OECD.AI terms; linked article content retains source rights"
+    },
+    {
+      "name": "AI Incident Database",
+      "url": "https://incidentdatabase.ai/research/snapshots/",
+      "snapshot": "backup-20261019101022.tar.bz2",
+      "license_note": "Database CC BY-SA 4.0; report contents retain source rights"
+    },
+    {
+      "name": "MIT AI Incident Tracker",
+      "url": "https://airisk.mit.edu/ai-incident-tracker",
+      "snapshot": "2026-10-21",
+      "license_note": "MIT site CC BY 4.0; underlying AIID records CC BY-SA 4.0"
+    }
+  ],
+  "taxonomy": {
+    "name": "HEART AI Risk Taxonomy",
+    "cards": 622,
+    "mapping_model": "bge-m3:latest",
+    "model_digest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab",
+    "validation": {
+      "primary_release": "model-based; not human validated",
+      "noncircular_remapping": "title, incident narrative and AI-system description only; source labels held out",
+      "human_sample": "150-case stratified sheet frozen; adjudication pending",
+      "embodied_audit": "100-case rule-audit sheet frozen; adjudication pending"
+    }
+  },
+  "files": [
+    {
+      "path": "data/incidents/README.md",
+      "bytes": 3361,
+      "sha256": "3f39ff99aaeeb8734da4fa25e41d056600a2c38472e7c750b0a8d829558c3d28"
+    },
+    {
+      "path": "data/incidents/controls/01_home_domain_by_embodiment.csv",
+      "bytes": 488,
+      "sha256": "b64225b537f1154ef44277f2b0166dff61e941a9a863d5bbb3aaa57466b3660e"
+    },
+    {
+      "path": "data/incidents/controls/01_logistic_coefficients.csv",
+      "bytes": 1220,
+      "sha256": "e9492e243049dd7b4ca71113e5bf7c3c6bdca6c63689a5634dbab7e982080798"
+    },
+    {
+      "path": "data/incidents/controls/01_matched_control_summary.json",
+      "bytes": 442,
+      "sha256": "85b0d58a2d0df2650e1fc89b04726666dc462307d62e5a8d41c6543fb4125cb4"
+    },
+    {
+      "path": "data/incidents/controls/02_network_permutation_comparison.csv",
+      "bytes": 853,
+      "sha256": "c87a11871eb9f5a18de376b260518956004e82ae7f5f8f4b63005c74975ea8d9"
+    },
+    {
+      "path": "data/incidents/controls/03_robustness_summary.json",
+      "bytes": 4214,
+      "sha256": "c82c140f051f26baae066d6e843bf9c63f0f23c9d032ded4741033135c0ee5fe"
+    },
+    {
+      "path": "data/incidents/controls/04_agentic_summary.json",
+      "bytes": 699,
+      "sha256": "bcab9129c0c48fca9e55fece811f1681097a1e42767a317e08a2c865b7cedc70"
+    },
+    {
+      "path": "data/incidents/controls/05_actor_comparison.csv",
+      "bytes": 1072,
+      "sha256": "abf721bf7d11c5ac04e79438af93e145e62f1887e8d5298558f23fd985e475fb"
+    },
+    {
+      "path": "data/incidents/controls/06_regression_coefficients_comparison.csv",
+      "bytes": 1463,
+      "sha256": "fee2ec49269ca896fe35c835ca8640eecb9a2f1c0327da437f814f3c744bff64"
+    },
+    {
+      "path": "data/incidents/controls/06_top20_rank_intervals.csv",
+      "bytes": 6297,
+      "sha256": "8a6ca90e5cc98c406d7dc1153b3784c8adbcc09a7c6de765958951e3dbcaa61e"
+    },
+    {
+      "path": "data/incidents/controls/07_case_verification_table.csv",
+      "bytes": 6174,
+      "sha256": "8bd80e1282b807b0b5fa02ceef79660828a3a65b0344c4d44c052cbfeeb46811"
+    },
+    {
+      "path": "data/incidents/controls/README.md",
+      "bytes": 6217,
+      "sha256": "c6fac5b7ef479eb5cec78bcbf0e66c0329b3cb0f6ebf50519a05a579b003416f"
+    },
+    {
+      "path": "data/incidents/controls/input_manifest.json",
+      "bytes": 1420,
+      "sha256": "363c4a596d0bd942173f0b77a774013368ec50c36f138aa6470915e48a1159fc"
+    },
+    {
+      "path": "data/incidents/controls/manuscript_key_numbers.csv",
+      "bytes": 1170,
+      "sha256": "be342a659408291075aef576fe2b53cb26186562ba87fdc6fec5c10e364baeca"
+    },
+    {
+      "path": "data/incidents/controls/summary.json",
+      "bytes": 17167,
+      "sha256": "b88a66adc76763f621513a6566244e868311abb3d06f9da502481cf48157cfa7"
+    },
+    {
+      "path": "data/incidents/controls/validation_report.json",
+      "bytes": 7228,
+      "sha256": "bf5f10798b7dbac3fbbe1bea064f0f7d57b7e0900fb7bbcf2585835c17a3ce74"
+    },
+    {
+      "path": "data/incidents/downloads/canonical_incidents_compact.json",
+      "bytes": 3299530,
+      "sha256": "dac014d242286e2cd5a053d1eae6fbe53b097656fd28ac46f9a8700a111f2edb"
+    },
+    {
+      "path": "data/incidents/downloads/data_quality.json",
+      "bytes": 600,
+      "sha256": "61c71119da21aa627c06344b56df866e9500472e1b157f3e0b0192c5d9b98406"
+    },
+    {
+      "path": "data/incidents/downloads/duplicate_candidates.csv",
+      "bytes": 239,
+      "sha256": "d542b1612298ff801147118864d40861998f5c8d63f59472af8e2a50a9a2da68"
+    },
+    {
+      "path": "data/incidents/downloads/incident_heart_edges_k5.csv.gz",
+      "bytes": 1240538,
+      "sha256": "ce1e3d8a1b6a1ada989cf7707c5ea00f37653d5d7a28cf7d4a94d335d837048e"
+    },
+    {
+      "path": "data/incidents/downloads/network_metrics.json",
+      "bytes": 10484,
+      "sha256": "6d865de2ad1e7a61a60c577be281c7e55ce296e08cfb0efb4d09808b1758f275"
+    },
+    {
+      "path": "data/incidents/downloads/risk_cooccurrence_edges_k3.csv",
+      "bytes": 435570,
+      "sha256": "39db1a8403701791dd0bc7dfb0bb9133243d22d9676efa9d3f3dac8cc479f89c"
+    },
+    {
+      "path": "data/incidents/downloads/risk_network_nodes_k3.csv",
+      "bytes": 63578,
+      "sha256": "c22315149fb698a392dc9b0c86f34eaf34b7ea235e25cd4966faa491fd6390c3"
+    },
+    {
+      "path": "data/incidents/downloads/source_records.csv.gz",
+      "bytes": 3633469,
+      "sha256": "15ccbbeaf69d173fed464a98c34ff46ebe013ff9177e4c9b8f158a974c3d4b73"
+    },
+    {
+      "path": "data/incidents/incidents_compact.json",
+      "bytes": 3299530,
+      "sha256": "dac014d242286e2cd5a053d1eae6fbe53b097656fd28ac46f9a8700a111f2edb"
+    },
+    {
+      "path": "data/incidents/network_edges_k3.json",
+      "bytes": 214769,
+      "sha256": "cfdd0016d9e74ec5dcc49f68fc0b8aa7294e11088a7ecb28ce010e776d02bb6c"
+    },
+    {
+      "path": "data/incidents/network_metrics.json",
+      "bytes": 10484,
+      "sha256": "6d865de2ad1e7a61a60c577be281c7e55ce296e08cfb0efb4d09808b1758f275"
+    },
+    {
+      "path": "data/incidents/network_nodes_k3.json",
+      "bytes": 147518,
+      "sha256": "be0f81ecd21c3adf57565c2f1ff5193793d42b67649b4471da2f47a2b7dd6038"
+    },
+    {
+      "path": "data/incidents/validation/benign_intent_cases.csv",
+      "bytes": 68481,
+      "sha256": "02ea9388848f62d3189caa6a16d0f1d01aa87bc62259794f36c2c50408812e61"
+    },
+    {
+      "path": "data/incidents/validation/bridge_analysis_k3_k5.csv",
+      "bytes": 10391,
+      "sha256": "12eba644acb11c608aeb9e10bacc9725c7d92b18aa399e6f58f92efde0ee31e6"
+    },
+    {
+      "path": "data/incidents/validation/embodied_rule_audit_sample_100.csv",
+      "bytes": 126245,
+      "sha256": "4a9a8d5b792fcce0b6c230cdfe91f9992011af2c2175fa65b00396dce2d4a4f2"
+    },
+    {
+      "path": "data/incidents/validation/embodied_subset_audit.csv.gz",
+      "bytes": 2271777,
+      "sha256": "65b0f3aa98573d024195819b67dc4d3bc67cc661cc4407c2bae995b76132fb69"
+    },
+    {
+      "path": "data/incidents/validation/external_label_validation.csv",
+      "bytes": 643,
+      "sha256": "8e40f1a10a77d864dc871fdbd68b4cc2f3dcb275d92d63146bdfebd8ec1f658d"
+    },
+    {
+      "path": "data/incidents/validation/hubness_residuals.csv",
+      "bytes": 781170,
+      "sha256": "0065b418286d870aa2b0b1e4bbf625400eddf56fb6bb0ba91de2527e8459d774"
+    },
+    {
+      "path": "data/incidents/validation/human_validation_sample_150.csv",
+      "bytes": 234525,
+      "sha256": "1c31e8a90a5ea26b6d4dc36891073dfc24ce1139c1b2b48514cf11f130a990d1"
+    },
+    {
+      "path": "data/incidents/validation/noncircular_incident_heart_edges_k5.csv.gz",
+      "bytes": 1052246,
+      "sha256": "2ba1fd00b7b85008998510e7583c3bee1c7323ee48b86ce52dde06cb34cceac9"
+    },
+    {
+      "path": "data/incidents/validation/validation_summary.json",
+      "bytes": 3628,
+      "sha256": "5b78c7d19900ee0f269233a9581ab06bfe6e5946741d2e9840043f4e3342dc84"
+    }
+  ]
+}

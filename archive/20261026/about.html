@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About HEART and a guide to exploring the AI risk space and evidence-linked risk cards.">
+  <title>About HEART | AI risk space</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles-v2.css">
+  <link rel="stylesheet" href="assets/institution.css">
+  <link rel="stylesheet" href="assets/explorer-layout.css?v=logo-black-20261025">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="HEART home"><span class="heart-brand-copy"><span class="brand-kicker"><span class="brand-gold-dot" aria-hidden="true"></span>AI Risk Taxonomy for General, Agentic, and Physical AI</span><strong>HEA<span class="heart-brand-r">R</span>T</strong><small>Hybrid Evidence-based AI Risk Taxonomy</small></span></a>
+    <nav aria-label="Primary navigation"><a href="https://github.com/deep1003/HEART-AI-Risk-Taxonomy" target="_blank" rel="noopener noreferrer">GitHub</a></nav>
+  </header>
+  <main>
+    <nav class="section-nav" aria-label="Page sections"><div class="explorer-tabs"><a href="about.html?v=shared-shell-20261010" aria-current="page">About HEART</a><a href="./?v=shared-shell-20261010#explore">AI risk taxonomy</a><a href="./?v=shared-shell-20261010#ai-risk-space">AI risk space</a><a href="incidents.html?v=shared-shell-20261010">AI risk incidents</a></div></nav>
+    <article class="about-content">
+      <h1>About HEART</h1>
+      <p>HEART (Hybrid Evidence-based AI Risk Taxonomy) organizes <strong>622 bilingual, evidence-linked risk cards into 55 categories</strong> across General, Agentic, and Physical AI. It provides a shared vocabulary for identifying risks that arise from model outputs, delegated decisions, and physical actions. Each card links a risk definition to its place in the hierarchy and to its supporting evidence. The categories were designed from the literature, and experts wrote and assigned the cards; these assignments serve as the reference for the evaluations below.</p>
+      <h2>Key results</h2>
+      <p><strong>Iterative consolidation.</strong> The grouping algorithm (Algorithm 1) consolidated 1,612 candidate formulations into <strong>792 representatives</strong> after five iterations, which experts then refined into the 622 cards.</p>
+      <p><strong>Category assignment.</strong> Using bilingual names and definitions within known L1 domains, the assignment algorithm (Algorithm 2) agrees with the expert reference for <strong>65.11% of cards</strong> at Top-1 and <strong>84.41%</strong> at Top-3 (BGE-M3, 55-category release).</p>
+      <details id="evaluation-details" class="about-mapping-details">
+        <summary>Method</summary>
+        <p>The construction evidence comprises 82,971 scholarly publications, policy and technical reports, and patents. Candidate risks were generated with HDBSCAN grouping and class-based TF-IDF summaries and then consolidated iteratively (Algorithm 1). Cards are assigned by embedding similarity within eligible domains, with category centroids anchored to the expert definitions and refined iteratively (Algorithm 2).</p>
+        <p>The AI risk space is an exploration layer built on the same embeddings. Each card is linked to its eight nearest neighbors (BGE-M3 cosine similarity of at least 0.60), and node positions are computed with ForceAtlas2. Color indicates hierarchy-related semantic shades and node size indicates weighted degree; neither represents severity, likelihood, or causality.</p>
+      </details>
+      <h2>How to use it</h2>
+      <p>HEART can be explored in three ways, depending on your question.</p>
+      <ol>
+        <li><strong>Browse the hierarchy.</strong> Open <a href="./?v=shared-shell-20261010#explore">AI risk taxonomy</a> to move from the three domains down to individual risk cards. Use the search box to find cards by ID, name, definition, or evidence, or narrow the list by domain and L3 category.</li>
+        <li><strong>Explore related risks.</strong> Open <a href="./?v=shared-shell-20261010#ai-risk-space">AI risk space</a> to see how cards relate in meaning. Select a keyword (for example, <em>Prompt injection</em>) or an application (for example, <em>Financial AI Agent</em>) to highlight relevant cards, then select any node to read its definition, hierarchy, and evidence in the side panel. Scroll or pinch to zoom, drag to pan, and double-click the background to reset the view; your filters remain in place.</li>
+        <li><strong>Apply it to a service.</strong> Treat the highlighted cards as a starting checklist. For your own service, confirm which risks apply to its actual capabilities, then record the relevant controls and accountable owners.</li>
+      </ol>
+      <p><a href="incidents.html?v=shared-shell-20261010">AI risk incidents</a> outlines planned incident monitoring; collection has not yet started.</p>
+      <h3>Keywords &amp; applications</h3>
+      <p>Keyword filters combine semantic similarity with reviewed scope decisions, and application filters apply capability-based rules. Filters highlight candidate risks; they do not change taxonomy assignments.</p>
+      <details id="mapping-details" class="about-mapping-details">
+        <summary>Mapping and application profiles</summary>
+        <p>Keyword concepts are compared with English card names and definitions using BGE-M3 cosine similarity, concept-specific thresholds (0.60–0.75), and reviewed inclusions and exclusions. Application profiles combine eligible domains, approved card or category IDs, and English text terms, followed by exclusions. Both are applicability rules rather than validated classification scores.</p>
+        <p><strong>AI for Everyone (Korea)</strong> is based on <a href="https://www.yna.co.kr/view/AKR20260904048352017" target="_blank" rel="noopener noreferrer">reported service plans</a> for chatbot responses, search, and delegated tasks such as applications, bookings, and payments. The profile highlights 294 candidate risks (259 General AI and 35 Agentic AI); Physical AI is excluded, and Agentic AI risks apply only when delegation is enabled. The profile reflects HEART's conditional assessment, not evidence of service failures.</p>
+        <p><strong>Financial AI Agent</strong> follows the <a href="https://www.fsec.or.kr/bbs/detail?menuNo=69&amp;bbsNo=12122" target="_blank" rel="noopener noreferrer">Financial Security Institute's 17 security inspection items</a> across six areas. Each item was restated as the risk that arises when its control fails, and candidate L4 cards retrieved with bilingual BGE-M3 embeddings were adjudicated by mechanism, protected object, and harm. Sixteen items map to 23 unique cards; resource exhaustion has no exact match, and memory isolation and kill-switch coverage match partially. <a href="financial-ai-agent-mapping.html">View the criterion-level mapping table</a>.</p>
+      </details>
+      <h2>Scope and limits</h2>
+      <p>Coverage reflects published evidence and expert judgment. The evaluations compare the algorithms with the expert reference on the current inventory, and results vary with the embedding model and input text. Probability and severity are not assigned, and application profiles should be validated for each service. HEART supports risk identification and review rather than automatic risk scoring or certification.</p>
+    </article>
+  </main>
+  <footer class="site-footer publisher-footer"><div class="publisher-identity"><a class="kt-logo-link" href="https://corp.kt.com/eng/" target="_blank" rel="noopener noreferrer" aria-label="KT Corporation official website"><img src="assets/kt-logo-light.svg" alt="KT" width="40" height="40"></a><div><p class="publisher-name">Frontier AI Lab, KT Corporation</p><a class="publisher-contact" href="mailto:responsible.ai@kt.com">responsible.ai@kt.com</a></div></div></footer>
+</body>
+</html>

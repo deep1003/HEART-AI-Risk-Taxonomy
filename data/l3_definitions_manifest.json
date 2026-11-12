@@ -1,7 +1,1 @@
-{
-  "revision_date": "2026-10-25",
-  "category_count": 55,
-  "authoritative_source": "Overleaf project 6aa7919b489bd677c5e97aaf, root appendix_a.tex",
-  "source_sha256": "09e4ba2ec4e7f9edf70ac54f68c4c1382ed8dabaf95ea068c2a953cb5849f776",
-  "scope": "Current bilingual L3 definitions. L4 cards, category assignments, embeddings, evaluation inputs and incident records are unchanged."
-}
+{"version":"20261112","count":55,"source":"HEART Technical Report Appendix A, 12 November 2026","sha256":"d9ffe744b357b4fa12c76b17ddf58742d5fed85868efb8408e49c3b23fe10738"}

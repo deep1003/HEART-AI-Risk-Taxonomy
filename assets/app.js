@@ -58,7 +58,7 @@ function applyFilters() {
     if (state.l2 && card.L2_ID !== state.l2) return false;
     if (l3 && card.L3_ID !== l3) return false;
     if (!query) return true;
-    const text = [card.L4_ID, card.L4_Name_en, card.L4_Name_ko, card.Risk_Definition_en, card.Risk_Definition_ko, card.L3_Name_en, card.L3_Name_ko, card.Evidence_Reference_Title].join(' ').toLocaleLowerCase();
+    const text = [card.L4_ID, card.L4_Name_en, card.L4_Name_ko, card.Risk_Definition_en, card.Risk_Definition_ko, card.L3_Name_en, card.L3_Name_ko, card.Evidence_Reference_Title, ...(card.Previous_IDs || []).filter(id => !state.cards.some(c => c.L4_ID === id))].join(' ').toLocaleLowerCase();
     return text.includes(query);
   });
   state.visible = 48;
@@ -105,14 +105,14 @@ function openCard(card) {
     <section class="detail-section"><h3>Risk definition</h3><p>${esc(card.Risk_Definition_en)}</p><p lang="ko">${esc(card.Risk_Definition_ko)}</p></section>
     ${window.HEARTL3.html(card.L3_ID)}
     ${attributeSection}
-    <section class="detail-section"><h3>Evidence reference</h3><a class="evidence-link" href="${esc(card.Evidence_URL)}" target="_blank" rel="noopener noreferrer">${esc(card.Evidence_Reference_Title)}</a><p>${referenceMeta}</p><blockquote>${esc(card.Evidence_Quote)}</blockquote><p class="source-note">${esc(card.Evidence_Quote_Location)}</p></section>
+    ${renderEvidence(card) ? `<section class="detail-section"><h3>Evidence references</h3>${renderEvidence(card)}</section>` : ""}
     <section class="detail-section"><h3>Future assessment fields</h3><div class="future-fields"><div class="future-field"><span>Probability</span></div><div class="future-field"><span>Severity</span></div></div></section>`;
   el('card-dialog').showModal();
 }
 
 async function start() {
   await window.HEARTL3.ready;
-  const response = await fetch('data/heart_l4_risk_cards.json?v=classification-20261026');
+  const response = await fetch('data/heart_l4_risk_cards.json?v=final-592-20261112');
   if (!response.ok) throw new Error(`Dataset request failed: ${response.status}`);
   state.cards = (await response.json()).map(preferEvidencePDF);
   state.cards.sort((a,b) => domainOrder[a.L1_Name_en] - domainOrder[b.L1_Name_en] || a.L3_ID.localeCompare(b.L3_ID) || a.L4_ID.localeCompare(b.L4_ID));
