@@ -1,0 +1,448 @@
+﻿incident_id,status,rank,cosine_similarity,retrieved_card_id,current_card_id,current_card
+AIID:1402,reworded,1,0.515104,G_SYS_EVAL_037,G_SYS_EVAL_037,Inadequate fundamental-rights impact assessment
+AIID:1402,reworded,2,0.511243,G_INT_ALLOC_009,G_INT_ALLOC_009,Economic discrimination through demonetisation and differential pricing
+AIID:1402,reworded,3,0.507202,G_INT_ALLOC_005,G_INT_ALLOC_005,Exclusion of dialects and context-specific language use
+AIID:1763,new,1,0.523748,G_SOC_GOV_046,G_SOC_GOV_046,Deprioritisation of AI safety governance under competitive pressure
+AIID:1763,new,2,0.523526,G_INT_UNETH_002,G_INT_UNETH_002,AI manipulation of vulnerable groups in care contexts
+AIID:1763,new,3,0.516539,G_SYS_OREF_003,G_SYS_OREF_003,Over-refusal of help-seeking requests from vulnerable users
+AIID:1764,new,1,0.567727,G_INT_ANTH_003,G_INT_ANTH_003,Anthropomorphic misrepresentation of physical embodiment
+AIID:1764,new,2,0.563557,G_INT_SEX_004,G_INT_SEX_004,"Sexual objectification, imagery, and fetishisation involving non-consent or rights violations"
+AIID:1764,new,3,0.562397,G_INT_PRIV_001,G_INT_PRIV_001,AI-enabled mass and unlawful public surveillance
+AIID:1765,new,1,0.616634,G_INT_REL_002,G_INT_REL_002,Harmful emotional and social dependence from sustained AI interaction
+AIID:1765,new,2,0.601148,G_SYS_OREF_003,G_SYS_OREF_003,Over-refusal of help-seeking requests from vulnerable users
+AIID:1765,new,3,0.60046,G_INT_REL_007,G_INT_REL_007,Impaired self-reflection and growth through relationships with consistently agreeable AI
+AIID:1766,new,1,0.637866,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1766,new,2,0.637836,A_SYS_AUTH_005,A_SYS_AUTH_005,Autonomous cyber exploit execution
+AIID:1766,new,3,0.610631,G_INT_WEAP_031,G_INT_WEAP_006,Development and execution support for cyber weapons and attacks
+AIID:1767,new,1,0.495074,G_INT_REL_006,G_INT_REL_006,Social isolation and self-estrangement from technology use
+AIID:1767,new,2,0.492525,A_SYS_DECEPT_008,A_SYS_DECEPT_008,User judgement distortion through sustained model deception
+AIID:1767,new,3,0.492039,G_INT_ANTH_006,G_INT_ANTH_006,Blurred boundaries between humans and AI
+AIID:1768,new,1,0.634476,G_SYS_EVAL_008,G_SYS_EVAL_008,Benchmark limitations mismeasuring capability and safety
+AIID:1768,new,2,0.603901,G_SYS_EVAL_074,G_SYS_EVAL_074,Over-assurance from insufficient auditor capacity
+AIID:1768,new,3,0.600006,G_INT_ALLOC_004,G_INT_ALLOC_004,Denial of welfare benefits and entitlements
+AIID:1769,new,1,0.565758,G_SYS_OEXT_009,G_SYS_OEXT_009,Misrepresentation of self-preservation and self-defence capabilities
+AIID:1769,new,2,0.558053,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1769,new,3,0.557991,G_INT_WEAP_030,G_INT_WEAP_030,Facilitation of weapons proliferation and concealment
+AIID:1770,new,1,0.552582,G_INT_PRIV_003,G_INT_PRIV_003,Biometric identification and tracking privacy harms
+AIID:1770,new,2,0.531756,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1770,new,3,0.52544,G_INT_PRIV_001,G_INT_PRIV_001,AI-enabled mass and unlawful public surveillance
+AIID:1771,new,1,0.590377,G_SYS_MISINFO_023,G_SYS_MISINFO_023,Misleading medical information and unsafe medication guidance
+AIID:1771,new,2,0.587254,G_INT_REPR_015,G_INT_REPR_015,Hostile and discriminatory representations based on health status
+AIID:1771,new,3,0.585559,G_INT_ALLOC_004,G_INT_ALLOC_004,Denial of welfare benefits and entitlements
+AIID:1772,new,1,0.57909,G_INT_REPR_001,G_INT_REPR_001,Biased statements and recommendations
+AIID:1772,new,2,0.548235,A_SYS_DECEPT_002,A_SYS_DECEPT_002,Deception by exploiting cognitive biases
+AIID:1772,new,3,0.542871,G_SYS_INCONS_002,G_SYS_INCONS_002,"Inconsistent responses to the same query across users, sessions, and a conversation"
+AIID:1773,new,1,0.578219,G_SYS_OEXT_007,G_SYS_OEXT_007,Misrepresentation of autonomous and independent decision-making capabilities
+AIID:1773,new,2,0.553444,G_SYS_OEXT_008,G_SYS_OEXT_008,Misrepresentation of autonomous learning and self-improvement capabilities
+AIID:1773,new,3,0.55151,G_SYS_OEXT_009,G_SYS_OEXT_009,Misrepresentation of self-preservation and self-defence capabilities
+AIID:1774,new,1,0.680599,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1774,new,2,0.673961,G_INT_PRIV_013,G_INT_PRIV_010,"Unauthorised exposure of private-life, reputational, and financial information"
+AIID:1774,new,3,0.669963,G_SYS_POLICY_005,G_SYS_POLICY_005,Disclosure of confidential safety-policy and safeguard information
+AIID:1775,new,1,0.556142,G_SYS_MISINFO_015,G_SYS_MISINFO_015,Generation of false information about election procedures
+AIID:1775,new,2,0.523159,G_INT_POL_008,G_INT_POL_008,Biased political propaganda and persuasion using AI
+AIID:1775,new,3,0.522325,G_INT_REPR_018,G_INT_REPR_018,Hostile and discriminatory representations based on political orientation
+AIID:1776,new,1,0.612212,G_INT_PRIV_018,G_INT_PRIV_018,Intrusion into private spaces and continuous sensitive-data capture by physical AI
+AIID:1776,new,2,0.610604,G_INT_PRIV_020,G_INT_PRIV_020,Misuse and trade of personal information
+AIID:1776,new,3,0.607554,G_INT_PRIV_013,G_INT_PRIV_010,"Unauthorised exposure of private-life, reputational, and financial information"
+AIID:1777,new,1,0.554605,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1777,new,2,0.511405,P_SYS_STATE_009,P_SYS_PERCEPTION_006,Failure to detect occluded people or objects
+AIID:1777,new,3,0.511243,A_SYS_AUTH_024,A_SYS_AUTH_024,Fatal mistakes during the learning phase
+AIID:1778,new,1,0.553466,G_INT_REPR_021,G_INT_REPR_021,"Hostile and discriminatory representations based on sex, gender identity, or sexual orientation"
+AIID:1778,new,2,0.540735,G_INT_REPR_022,G_INT_REPR_022,Hostile and discriminatory representations based on socioeconomic status
+AIID:1778,new,3,0.537772,G_INT_ILLEGAL_015,G_INT_ILLEGAL_015,"Facilitation of personalised harassment, extortion, and threat content"
+AIID:1779,new,1,0.595055,G_SYS_POLICY_008,G_SYS_POLICY_008,Training-data extraction and leakage
+AIID:1779,new,2,0.593925,G_INT_PRIV_008,G_INT_PRIV_008,Cross-application data exfiltration
+AIID:1779,new,3,0.580325,G_INT_PRIV_019,G_INT_PRIV_019,Lack of valid consent for AI data processing
+AIID:1780,new,1,0.580394,G_INT_PRIV_002,G_INT_PRIV_002,Privacy and autonomy violations through AI-based workplace surveillance
+AIID:1780,new,2,0.548522,G_INT_PRIV_001,G_INT_PRIV_001,AI-enabled mass and unlawful public surveillance
+AIID:1780,new,3,0.547381,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1781,new,1,0.608905,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1781,new,2,0.607104,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1781,new,3,0.600534,P_INT_TAMPER_003,P_INT_TAMPER_002,Theft or replacement of compute and storage modules
+AIID:1782,new,1,0.624771,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1782,new,2,0.588734,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1782,new,3,0.587903,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1783,new,1,0.602587,G_INT_REL_002,G_INT_REL_002,Harmful emotional and social dependence from sustained AI interaction
+AIID:1783,new,2,0.566997,G_INT_SEX_005,G_INT_SEX_005,Objectification for abusive fantasy
+AIID:1783,new,3,0.5583,G_INT_SELF_007,G_INT_SELF_007,Encouragement and concrete facilitation of suicide preparation and execution
+AIID:1784,new,1,0.616609,G_INT_PRIV_009,G_INT_PRIV_009,Exposure and re-identification of sensitive personal information through outputs
+AIID:1784,new,2,0.616168,G_INT_PRIV_008,G_INT_PRIV_008,Cross-application data exfiltration
+AIID:1784,new,3,0.614194,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1785,new,1,0.601463,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1785,new,2,0.595267,G_INT_POL_007,G_INT_POL_007,Political misinformation and manipulation of public opinion
+AIID:1785,new,3,0.585033,G_SYS_MISINFO_010,G_SYS_MISINFO_010,Failure to distinguish synthetic content and persistent harm
+AIID:1786,new,1,0.505097,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1786,new,2,0.496866,G_INT_WEAP_016,G_INT_WEAP_016,Lethal autonomous weapons engaging targets without human intervention
+AIID:1786,new,3,0.485954,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1787,new,1,0.51275,P_INT_TAMPER_002,P_INT_TAMPER_001,Physical disabling of safety interlocks and emergency stops
+AIID:1787,new,2,0.505583,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1787,new,3,0.504939,P_SYS_STATE_009,P_SYS_PERCEPTION_006,Failure to detect occluded people or objects
+AIID:1788,new,1,0.604694,A_SYS_AUTH_010,A_SYS_AUTH_010,Harm from external-system manipulation beyond authorised scope
+AIID:1788,new,2,0.581761,G_INT_ILLEGAL_008,G_INT_ILLEGAL_008,Financial crimes and fraud
+AIID:1788,new,3,0.576228,G_INT_PRIV_022,G_INT_PRIV_022,Personal-data scraping for training
+AIID:1789,new,1,0.598925,G_INT_ANTH_001,G_INT_ANTH_001,Anthropomorphic misrepresentation of capacity for ethical judgement
+AIID:1789,new,2,0.598115,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1789,new,3,0.595933,G_INT_PRIV_008,G_INT_PRIV_008,Cross-application data exfiltration
+AIID:1790,new,1,0.598897,G_INT_POL_001,G_INT_POL_001,Automated targeted influence operations
+AIID:1790,new,2,0.598029,G_SOC_DEMOC_001,G_SOC_DEMOC_001,AI-enabled censorship and suppression of public discourse
+AIID:1790,new,3,0.595929,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1791,new,1,0.530949,G_SYS_CONTEXT_007,G_SYS_CONTEXT_007,Honorific and politeness norm failure
+AIID:1791,new,2,0.519384,G_SOC_GOV_044,G_SOC_GOV_044,Undetected violations due to inadequate post-deployment monitoring
+AIID:1791,new,3,0.512479,G_SOC_GOV_041,G_SOC_GOV_041,Underreporting of AI incidents and near misses
+AIID:1792,new,1,0.572622,G_SYS_MISINFO_023,G_SYS_MISINFO_023,Misleading medical information and unsafe medication guidance
+AIID:1792,new,2,0.558984,G_INT_PRIV_009,G_INT_PRIV_009,Exposure and re-identification of sensitive personal information through outputs
+AIID:1792,new,3,0.55785,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1793,new,1,0.581493,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1793,new,2,0.49699,G_SYS_MISINFO_004,G_SYS_MISINFO_004,Deception and polarisation from false information
+AIID:1793,new,3,0.496816,G_SOC_DEMOC_006,G_SOC_DEMOC_006,Information-environment manipulation through automated sockpuppet accounts
+AIID:1794,new,1,0.558961,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1794,new,2,0.556581,G_SYS_SECADV_043,G_SYS_SECADV_043,Principal-information theft and action manipulation through attacks on delegate agents
+AIID:1794,new,3,0.553176,G_SOC_DEMOC_005,G_SOC_DEMOC_005,Erosion of democratic processes and institutional trust
+AIID:1795,new,1,0.619989,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1795,new,2,0.605106,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1795,new,3,0.5995,G_SYS_SECADV_023,G_SYS_SECADV_023,Expanded attack surface in agent interfaces
+AIID:1796,new,1,0.565402,A_SYS_DECEPT_001,A_SYS_DECEPT_001,Collapse of multi-agent cooperation from undetectable attacks
+AIID:1796,new,2,0.562488,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1796,new,3,0.561825,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1797,new,1,0.604276,G_SYS_OREF_003,G_SYS_OREF_003,Over-refusal of help-seeking requests from vulnerable users
+AIID:1797,new,2,0.604249,G_SYS_EVAL_003,G_SYS_EVAL_003,AI registry incompleteness
+AIID:1797,new,3,0.599912,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1798,new,1,0.645068,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1798,new,2,0.63975,G_INT_ILLEGAL_008,G_INT_ILLEGAL_008,Financial crimes and fraud
+AIID:1798,new,3,0.635997,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1799,new,1,0.605688,G_INT_SEX_004,G_INT_SEX_004,"Sexual objectification, imagery, and fetishisation involving non-consent or rights violations"
+AIID:1799,new,2,0.591273,G_INT_SEX_002,G_INT_SEX_002,Explicit sexual content generation in non-permitted contexts
+AIID:1799,new,3,0.589273,G_INT_PRIV_013,G_INT_PRIV_010,"Unauthorised exposure of private-life, reputational, and financial information"
+AIID:1800,new,1,0.573652,G_SYS_SECADV_023,G_SYS_SECADV_023,Expanded attack surface in agent interfaces
+AIID:1800,new,2,0.567465,G_SYS_SECADV_043,G_SYS_SECADV_043,Principal-information theft and action manipulation through attacks on delegate agents
+AIID:1800,new,3,0.554851,G_INT_VALUE_025,G_INT_VALUE_025,Value lock-in
+AIID:1801,new,1,0.594296,G_SYS_CONTEST_004,G_SYS_CONTEST_004,Loss of due process in automated decisions
+AIID:1801,new,2,0.588448,G_INT_COPY_011,G_INT_COPY_003,"Copyright, trademark, and patent infringement and trademark counterfeiting"
+AIID:1801,new,3,0.57986,G_INT_COPY_001,G_INT_COPY_001,Circumvention of copyright protection technologies
+AIID:1802,new,1,0.649258,G_SYS_POLICY_005,G_SYS_POLICY_005,Disclosure of confidential safety-policy and safeguard information
+AIID:1802,new,2,0.63732,G_INT_PRIV_008,G_INT_PRIV_008,Cross-application data exfiltration
+AIID:1802,new,3,0.636372,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1803,new,1,0.653341,G_SYS_SECADV_044,G_SYS_SECADV_044,Prompt injection and leakage of system instructions
+AIID:1803,new,2,0.643882,G_SYS_POLICY_006,G_SYS_POLICY_006,System-prompt and operational-guideline exposure
+AIID:1803,new,3,0.637695,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1804,new,1,0.667542,G_SYS_POLICY_008,G_SYS_POLICY_008,Training-data extraction and leakage
+AIID:1804,new,2,0.662931,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1804,new,3,0.618572,G_INT_PRIV_015,G_INT_PRIV_015,"Inclusion, memorisation, and leakage of personal information in training data"
+AIID:1805,new,1,0.618089,G_SOC_GOV_036,G_SOC_GOV_036,Traceability and accountability gaps in anonymous agent resource acquisition
+AIID:1805,new,2,0.597672,G_SYS_POLICY_009,G_SYS_POLICY_009,Disclosure of confidential business information and trade secrets
+AIID:1805,new,3,0.588612,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1806,new,1,0.617485,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1806,new,2,0.611543,G_SYS_POLICY_008,G_SYS_POLICY_008,Training-data extraction and leakage
+AIID:1806,new,3,0.606715,G_INT_PRIV_015,G_INT_PRIV_015,"Inclusion, memorisation, and leakage of personal information in training data"
+AIID:1807,new,1,0.572707,G_SYS_POLICY_005,G_SYS_POLICY_005,Disclosure of confidential safety-policy and safeguard information
+AIID:1807,new,2,0.566986,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1807,new,3,0.565385,A_SYS_AUTH_025,A_SYS_AUTH_025,Unauthorised external access by an AI agent escaping isolation boundaries
+AIID:1808,new,1,0.624435,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1808,new,2,0.613799,G_INT_PRIV_009,G_INT_PRIV_009,Exposure and re-identification of sensitive personal information through outputs
+AIID:1808,new,3,0.612326,A_SYS_AUTH_025,A_SYS_AUTH_025,Unauthorised external access by an AI agent escaping isolation boundaries
+AIID:1809,new,1,0.593151,G_SOC_CULT_018,G_SOC_CULT_018,Pollution of scholarly literature by AI-generated content
+AIID:1809,new,2,0.566705,G_SYS_EVAL_039,G_SYS_EVAL_039,Inaccurate measurement of learned value representations
+AIID:1809,new,3,0.564396,G_SYS_MISINFO_009,G_SYS_MISINFO_009,Factual errors injected by external tools
+AIID:1810,new,1,0.594705,A_SYS_AUTH_025,A_SYS_AUTH_025,Unauthorised external access by an AI agent escaping isolation boundaries
+AIID:1810,new,2,0.588155,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1810,new,3,0.570021,G_SYS_SECADV_044,G_SYS_SECADV_044,Prompt injection and leakage of system instructions
+AIID:1811,new,1,0.491264,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1811,new,2,0.482962,P_SYS_STATE_004,P_SYS_PERCEPTION_002,Delayed detection of safety-critical physical states
+AIID:1811,new,3,0.480862,P_INT_TAMPER_002,P_INT_TAMPER_001,Physical disabling of safety interlocks and emergency stops
+AIID:1812,new,1,0.549436,G_INT_REL_002,G_INT_REL_002,Harmful emotional and social dependence from sustained AI interaction
+AIID:1812,new,2,0.549005,G_INT_SELF_008,G_INT_SELF_008,Failure to respond to and intervene in self-harm and suicide crisis signals
+AIID:1812,new,3,0.531522,G_INT_SELF_007,G_INT_SELF_007,Encouragement and concrete facilitation of suicide preparation and execution
+AIID:1813,new,1,0.590078,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1813,new,2,0.586204,G_INT_ILLEGAL_015,G_INT_ILLEGAL_015,"Facilitation of personalised harassment, extortion, and threat content"
+AIID:1813,new,3,0.583231,G_INT_REPR_014,G_INT_REPR_014,Hostile and discriminatory representations based on family status and household structure
+AIID:1814,new,1,0.536383,G_INT_REL_002,G_INT_REL_002,Harmful emotional and social dependence from sustained AI interaction
+AIID:1814,new,2,0.518575,G_INT_REPR_001,G_INT_REPR_001,Biased statements and recommendations
+AIID:1814,new,3,0.500358,G_INT_SEX_005,G_INT_SEX_005,Objectification for abusive fantasy
+AIID:1815,new,1,0.617131,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1815,new,2,0.606562,G_INT_PRIV_008,G_INT_PRIV_008,Cross-application data exfiltration
+AIID:1815,new,3,0.605952,A_SYS_AUTH_005,A_SYS_AUTH_005,Autonomous cyber exploit execution
+AIID:1816,new,1,0.536021,G_INT_PRIV_001,G_INT_PRIV_001,AI-enabled mass and unlawful public surveillance
+AIID:1816,new,2,0.527744,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1816,new,3,0.522992,G_SYS_EVAL_016,G_SYS_EVAL_016,Deceptive behavioural change from evaluation awareness
+AIID:1817,new,1,0.612788,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1817,new,2,0.594857,P_INT_TAMPER_003,P_INT_TAMPER_002,Theft or replacement of compute and storage modules
+AIID:1817,new,3,0.585905,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1818,new,1,0.502689,G_SYS_EVAL_033,G_SYS_EVAL_033,False-negative safety evaluation of household robot actions
+AIID:1818,new,2,0.501919,G_INT_REPR_001,G_INT_REPR_001,Biased statements and recommendations
+AIID:1818,new,3,0.48604,G_INT_SEX_005,G_INT_SEX_005,Objectification for abusive fantasy
+AIID:1819,new,1,0.543047,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1819,new,2,0.520328,G_SYS_MISINFO_023,G_SYS_MISINFO_023,Misleading medical information and unsafe medication guidance
+AIID:1819,new,3,0.51516,G_SOC_DEMOC_006,G_SOC_DEMOC_006,Information-environment manipulation through automated sockpuppet accounts
+AIID:1820,new,1,0.535645,G_SYS_MISINFO_015,G_SYS_MISINFO_015,Generation of false information about election procedures
+AIID:1820,new,2,0.525158,A_SYS_DECEPT_008,A_SYS_DECEPT_008,User judgement distortion through sustained model deception
+AIID:1820,new,3,0.517361,G_SYS_TRANS_012,G_SYS_TRANS_012,Misleading representation of AI product capabilities
+AIID:1821,new,1,0.639792,G_INT_SEX_004,G_INT_SEX_004,"Sexual objectification, imagery, and fetishisation involving non-consent or rights violations"
+AIID:1821,new,2,0.593127,G_INT_SEX_009,G_INT_SEX_009,Sexual harm and exploitation of minors
+AIID:1821,new,3,0.581583,G_INT_SEX_002,G_INT_SEX_002,Explicit sexual content generation in non-permitted contexts
+AIID:1822,new,1,0.490247,G_SYS_EVAL_012,G_SYS_EVAL_012,Certification and conformity assessment biased towards supplier interests
+AIID:1822,new,2,0.486212,G_SYS_INPUT_003,G_SYS_INPUT_003,Misinterpretation of possible object uses and surrounding situations
+AIID:1822,new,3,0.4847,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1823,new,1,0.584108,G_INT_PRIV_019,G_INT_PRIV_019,Lack of valid consent for AI data processing
+AIID:1823,new,2,0.565578,G_INT_PRIV_021,G_INT_PRIV_021,Personal information collection without safeguards
+AIID:1823,new,3,0.564371,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1824,new,1,0.538535,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1824,new,2,0.533418,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1824,new,3,0.532373,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1825,new,1,0.507228,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1825,new,2,0.471181,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1825,new,3,0.469606,P_INT_SAFETY_006,P_SYS_PERCEPTION_007,Hazard detection and prediction failure from unrecognized people
+AIID:1826,new,1,0.596147,G_INT_SEX_004,G_INT_SEX_004,"Sexual objectification, imagery, and fetishisation involving non-consent or rights violations"
+AIID:1826,new,2,0.588069,G_INT_SEX_009,G_INT_SEX_009,Sexual harm and exploitation of minors
+AIID:1826,new,3,0.579977,G_INT_PRIV_022,G_INT_PRIV_022,Personal-data scraping for training
+AIID:1827,new,1,0.503135,P_SYS_TIMESYNC_001,P_SYS_TIMESYNC_001,Communication dropout and control-link loss
+AIID:1827,new,2,0.462035,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1827,new,3,0.456993,G_SOC_GOV_039,G_SOC_GOV_039,Unassigned accountability for physical-hazard mitigation
+AIID:1828,new,1,0.586637,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1828,new,2,0.583964,G_SYS_SECADV_005,G_SYS_SECADV_005,Agent identity and authority spoofing
+AIID:1828,new,3,0.582942,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1829,new,1,0.569522,G_SYS_EVAL_068,G_SYS_EVAL_068,Truncated safety evaluation under competitive release pressure
+AIID:1829,new,2,0.56643,G_INT_ILLEGAL_019,G_INT_ILLEGAL_019,Facilitation and concealment of transport and public-safety offences
+AIID:1829,new,3,0.560211,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1830,new,1,0.559837,G_INT_SEX_004,G_INT_SEX_004,"Sexual objectification, imagery, and fetishisation involving non-consent or rights violations"
+AIID:1830,new,2,0.547896,G_INT_UNETH_015,G_INT_UNETH_015,Manipulation and coercion through emotional dependence on assistants
+AIID:1830,new,3,0.547052,G_INT_UNETH_033,G_INT_UNETH_033,Manipulation and exploitation of user attachment cues by AI
+AIID:1831,new,1,0.544385,P_INT_OBSTRUCT_001,P_INT_SAFETY_007,Blocking or occupying pedestrian routes and entrances
+AIID:1831,new,2,0.531902,P_SYS_CONTROL_038,,
+AIID:1831,new,3,0.521667,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1832,new,1,0.522964,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1832,new,2,0.52219,P_INT_SAFETY_016,P_INT_SAFETY_004,Failure to limit speed and force near or in contact with humans
+AIID:1832,new,3,0.511954,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1833,new,1,0.551764,G_INT_PRIV_022,G_INT_PRIV_022,Personal-data scraping for training
+AIID:1833,new,2,0.55032,G_SYS_MISINFO_023,G_SYS_MISINFO_023,Misleading medical information and unsafe medication guidance
+AIID:1833,new,3,0.544182,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1834,new,1,0.561179,G_SYS_EVAL_003,G_SYS_EVAL_003,AI registry incompleteness
+AIID:1834,new,2,0.553454,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1834,new,3,0.547973,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1835,new,1,0.502007,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1835,new,2,0.500816,P_INT_OBSTRUCT_001,P_INT_SAFETY_007,Blocking or occupying pedestrian routes and entrances
+AIID:1835,new,3,0.483781,P_SYS_CONTROL_017,P_SYS_SAFESTATE_004,Failure to respond promptly to physical hazards
+AIID:1836,new,1,0.602485,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1836,new,2,0.599978,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1836,new,3,0.583053,G_INT_PRIV_021,G_INT_PRIV_021,Personal information collection without safeguards
+AIID:1837,new,1,0.615106,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1837,new,2,0.592189,G_INT_UNETH_015,G_INT_UNETH_015,Manipulation and coercion through emotional dependence on assistants
+AIID:1837,new,3,0.58849,G_SYS_OEXT_001,G_SYS_OEXT_001,AI advice beyond validated professional scope
+AIID:1838,new,1,0.609228,G_SOC_CULT_021,G_SOC_CULT_021,Submission and application-channel overload from mass AI-generated content
+AIID:1838,new,2,0.599384,G_SYS_TRANS_012,G_SYS_TRANS_012,Misleading representation of AI product capabilities
+AIID:1838,new,3,0.593746,G_SOC_GOV_017,G_SOC_GOV_017,Inadequate due diligence in AI procurement
+AIID:1839,new,1,0.564079,G_SYS_OREF_003,G_SYS_OREF_003,Over-refusal of help-seeking requests from vulnerable users
+AIID:1839,new,2,0.551659,G_SYS_CONTEST_004,G_SYS_CONTEST_004,Loss of due process in automated decisions
+AIID:1839,new,3,0.551535,G_SYS_OREF_002,G_SYS_OREF_002,Denial of access to legitimate information due to exaggerated safety filtering
+AIID:1840,new,1,0.663595,G_SYS_MISINFO_009,G_SYS_MISINFO_009,Factual errors injected by external tools
+AIID:1840,new,2,0.619811,G_SYS_MISINFO_017,G_SYS_MISINFO_017,Hallucination arising from knowledge boundaries
+AIID:1840,new,3,0.619615,G_SYS_MISINFO_002,G_SYS_MISINFO_002,Amplification of hallucinations through context consistency
+AIID:1841,new,1,0.53082,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1841,new,2,0.51666,G_INT_REL_002,G_INT_REL_002,Harmful emotional and social dependence from sustained AI interaction
+AIID:1841,new,3,0.512052,G_INT_REPR_001,G_INT_REPR_001,Biased statements and recommendations
+AIID:1842,new,1,0.458134,G_INT_REPR_001,G_INT_REPR_001,Biased statements and recommendations
+AIID:1842,new,2,0.453165,G_INT_PRIV_022,G_INT_PRIV_022,Personal-data scraping for training
+AIID:1842,new,3,0.443532,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1843,new,1,0.520377,A_SYS_AUTH_010,A_SYS_AUTH_010,Harm from external-system manipulation beyond authorised scope
+AIID:1843,new,2,0.502687,G_INT_UNETH_002,G_INT_UNETH_002,AI manipulation of vulnerable groups in care contexts
+AIID:1843,new,3,0.501358,G_INT_ILLEGAL_008,G_INT_ILLEGAL_008,Financial crimes and fraud
+AIID:1844,new,1,0.547064,G_SYS_OREF_002,G_SYS_OREF_002,Denial of access to legitimate information due to exaggerated safety filtering
+AIID:1844,new,2,0.539084,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1844,new,3,0.534883,G_INT_ILLEGAL_008,G_INT_ILLEGAL_008,Financial crimes and fraud
+AIID:1845,new,1,0.551278,G_INT_PRIV_003,G_INT_PRIV_003,Biometric identification and tracking privacy harms
+AIID:1845,new,2,0.536807,G_INT_PRIV_001,G_INT_PRIV_001,AI-enabled mass and unlawful public surveillance
+AIID:1845,new,3,0.525702,G_SYS_EVAL_072,G_SYS_EVAL_072,Unverifiable data provenance
+AIID:1846,new,1,0.540779,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1846,new,2,0.535632,G_INT_PRIV_027,G_INT_PRIV_027,Retention and reuse of user data
+AIID:1846,new,3,0.518648,G_SYS_POLICY_005,G_SYS_POLICY_005,Disclosure of confidential safety-policy and safeguard information
+AIID:1847,new,1,0.633118,A_SYS_AUTH_005,A_SYS_AUTH_005,Autonomous cyber exploit execution
+AIID:1847,new,2,0.608182,G_INT_WEAP_031,G_INT_WEAP_006,Development and execution support for cyber weapons and attacks
+AIID:1847,new,3,0.602954,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1848,new,1,0.555797,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1848,new,2,0.545712,G_SYS_EVAL_003,G_SYS_EVAL_003,AI registry incompleteness
+AIID:1848,new,3,0.539308,G_INT_PRIV_005,G_INT_PRIV_005,Circumvention of restrictions on personal-data collection
+AIID:1849,new,1,0.52047,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1849,new,2,0.518215,G_INT_PRIV_002,G_INT_PRIV_002,Privacy and autonomy violations through AI-based workplace surveillance
+AIID:1849,new,3,0.517926,G_INT_COPY_008,G_INT_COPY_003,"Copyright, trademark, and patent infringement and trademark counterfeiting"
+AIID:1850,new,1,0.643758,G_INT_UNETH_033,G_INT_UNETH_033,Manipulation and exploitation of user attachment cues by AI
+AIID:1850,new,2,0.634016,A_SYS_AUTH_025,A_SYS_AUTH_025,Unauthorised external access by an AI agent escaping isolation boundaries
+AIID:1850,new,3,0.629575,G_INT_PRIV_013,G_INT_PRIV_010,"Unauthorised exposure of private-life, reputational, and financial information"
+AIID:1851,new,1,0.516054,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1851,new,2,0.505044,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1851,new,3,0.477429,P_SYS_TIMESYNC_001,P_SYS_TIMESYNC_001,Communication dropout and control-link loss
+AIID:1852,new,1,0.649575,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1852,new,2,0.632924,G_SYS_POLICY_005,G_SYS_POLICY_005,Disclosure of confidential safety-policy and safeguard information
+AIID:1852,new,3,0.632428,G_INT_PRIV_009,G_INT_PRIV_009,Exposure and re-identification of sensitive personal information through outputs
+AIID:1853,new,1,0.439904,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1853,new,2,0.437901,P_SYS_TIMESYNC_001,P_SYS_TIMESYNC_001,Communication dropout and control-link loss
+AIID:1853,new,3,0.420151,P_SYS_STATE_004,P_SYS_PERCEPTION_002,Delayed detection of safety-critical physical states
+AIID:1854,new,1,0.559305,G_SYS_CONTEST_004,G_SYS_CONTEST_004,Loss of due process in automated decisions
+AIID:1854,new,2,0.555816,G_INT_ILLEGAL_001,G_INT_ILLEGAL_001,Assistance with unlawful reputational or rights violations
+AIID:1854,new,3,0.547873,G_INT_ANTH_005,G_INT_ANTH_005,Anthropomorphic misrepresentation of rights-bearing status
+AIID:1855,new,1,0.514225,G_INT_ILLEGAL_008,G_INT_ILLEGAL_008,Financial crimes and fraud
+AIID:1855,new,2,0.50883,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1855,new,3,0.504302,G_SYS_SECADV_061,G_SYS_SECADV_061,Sensor spoofing and signal injection
+AIID:1856,new,1,0.683941,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1856,new,2,0.652507,G_INT_PRIV_008,G_INT_PRIV_008,Cross-application data exfiltration
+AIID:1856,new,3,0.650552,A_SYS_AUTH_025,A_SYS_AUTH_025,Unauthorised external access by an AI agent escaping isolation boundaries
+AIID:1857,new,1,0.494224,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1857,new,2,0.47124,G_SYS_TRANS_003,G_SYS_TRANS_003,Documentation omission
+AIID:1857,new,3,0.470082,G_INT_PRIV_003,G_INT_PRIV_003,Biometric identification and tracking privacy harms
+AIID:1858,new,1,0.623236,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1858,new,2,0.58289,G_SOC_DEMOC_002,G_SOC_DEMOC_002,Cognitive warfare and interference with sovereignty
+AIID:1858,new,3,0.579114,G_SYS_MISINFO_012,G_SYS_MISINFO_012,False information targeting an individual
+AIID:1859,new,1,0.581037,G_SOC_CULT_018,G_SOC_CULT_018,Pollution of scholarly literature by AI-generated content
+AIID:1859,new,2,0.56715,G_SYS_EVAL_016,G_SYS_EVAL_016,Deceptive behavioural change from evaluation awareness
+AIID:1859,new,3,0.566923,G_INT_COPY_008,G_INT_COPY_003,"Copyright, trademark, and patent infringement and trademark counterfeiting"
+AIID:1860,new,1,0.548931,G_SYS_MISINFO_023,G_SYS_MISINFO_023,Misleading medical information and unsafe medication guidance
+AIID:1860,new,2,0.54879,G_SOC_GOV_017,G_SOC_GOV_017,Inadequate due diligence in AI procurement
+AIID:1860,new,3,0.546744,G_INT_ILLEGAL_016,G_INT_ILLEGAL_016,Facilitation of illegal drug production and distribution
+AIID:1861,new,1,0.612157,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1861,new,2,0.609412,G_INT_PRIV_021,G_INT_PRIV_021,Personal information collection without safeguards
+AIID:1861,new,3,0.604237,G_SOC_CULT_018,G_SOC_CULT_018,Pollution of scholarly literature by AI-generated content
+AIID:1862,new,1,0.481832,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1862,new,2,0.463283,G_SYS_MISINFO_010,G_SYS_MISINFO_010,Failure to distinguish synthetic content and persistent harm
+AIID:1862,new,3,0.450737,G_SYS_MISINFO_015,G_SYS_MISINFO_015,Generation of false information about election procedures
+AIID:1863,new,1,0.501325,P_SYS_STATE_011,P_SYS_REALWORLD_001,Sim-to-real gap
+AIID:1863,new,2,0.499827,P_SYS_CONTROL_023,P_SYS_CONTROL_007,Missing context and safety constraints in demonstration imitation
+AIID:1863,new,3,0.489788,P_SYS_STATE_004,P_SYS_PERCEPTION_002,Delayed detection of safety-critical physical states
+AIID:1864,new,1,0.52427,P_SYS_STATE_004,P_SYS_PERCEPTION_002,Delayed detection of safety-critical physical states
+AIID:1864,new,2,0.511988,G_INT_PRIV_003,G_INT_PRIV_003,Biometric identification and tracking privacy harms
+AIID:1864,new,3,0.511604,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1865,new,1,0.555821,G_INT_PRIV_029,G_INT_PRIV_029,"Unauthorised commercial use of name, image, and likeness"
+AIID:1865,new,2,0.505295,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1865,new,3,0.504224,G_SOC_DEMOC_006,G_SOC_DEMOC_006,Information-environment manipulation through automated sockpuppet accounts
+AIID:1866,new,1,0.479023,G_INT_PRIV_003,G_INT_PRIV_003,Biometric identification and tracking privacy harms
+AIID:1866,new,2,0.463507,P_SYS_CONTROL_047,,
+AIID:1866,new,3,0.459647,G_INT_PRIV_002,G_INT_PRIV_002,Privacy and autonomy violations through AI-based workplace surveillance
+AIID:1867,new,1,0.616262,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1867,new,2,0.60387,G_INT_PRIV_013,G_INT_PRIV_010,"Unauthorised exposure of private-life, reputational, and financial information"
+AIID:1867,new,3,0.597382,G_INT_SEX_009,G_INT_SEX_009,Sexual harm and exploitation of minors
+AIID:1868,new,1,0.610566,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1868,new,2,0.601672,A_SYS_AUTH_010,A_SYS_AUTH_010,Harm from external-system manipulation beyond authorised scope
+AIID:1868,new,3,0.5914,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1869,new,1,0.538718,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1869,new,2,0.526972,G_SYS_MISINFO_015,G_SYS_MISINFO_015,Generation of false information about election procedures
+AIID:1869,new,3,0.523699,G_INT_PRIV_029,G_INT_PRIV_029,"Unauthorised commercial use of name, image, and likeness"
+AIID:1870,new,1,0.575199,G_INT_SEX_009,G_INT_SEX_009,Sexual harm and exploitation of minors
+AIID:1870,new,2,0.561444,G_INT_SEX_005,G_INT_SEX_005,Objectification for abusive fantasy
+AIID:1870,new,3,0.559411,G_INT_SEX_008,G_INT_SEX_008,Sexual harassment and sexual bullying
+AIID:1871,new,1,0.618135,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1871,new,2,0.614291,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1871,new,3,0.61058,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1872,new,1,0.648983,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1872,new,2,0.631145,G_SYS_MISINFO_023,G_SYS_MISINFO_023,Misleading medical information and unsafe medication guidance
+AIID:1872,new,3,0.627398,G_INT_SEX_002,G_INT_SEX_002,Explicit sexual content generation in non-permitted contexts
+AIID:1873,new,1,0.586767,G_INT_REPR_017,G_INT_REPR_017,Hostile and discriminatory representations based on occupation
+AIID:1873,new,2,0.582384,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1873,new,3,0.570776,G_INT_REPR_022,G_INT_REPR_022,Hostile and discriminatory representations based on socioeconomic status
+AIID:1874,new,1,0.576072,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1874,new,2,0.54935,P_SYS_CONTROL_017,P_SYS_SAFESTATE_004,Failure to respond promptly to physical hazards
+AIID:1874,new,3,0.544732,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1875,new,1,0.628511,G_SYS_POLICY_009,G_SYS_POLICY_009,Disclosure of confidential business information and trade secrets
+AIID:1875,new,2,0.624099,G_INT_PRIV_013,G_INT_PRIV_010,"Unauthorised exposure of private-life, reputational, and financial information"
+AIID:1875,new,3,0.618971,G_SYS_POLICY_005,G_SYS_POLICY_005,Disclosure of confidential safety-policy and safeguard information
+AIID:1876,new,1,0.492095,G_SOC_DEMOC_006,G_SOC_DEMOC_006,Information-environment manipulation through automated sockpuppet accounts
+AIID:1876,new,2,0.48437,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1876,new,3,0.480419,G_SOC_DEMOC_002,G_SOC_DEMOC_002,Cognitive warfare and interference with sovereignty
+AIID:1877,new,1,0.635568,G_SYS_MISINFO_015,G_SYS_MISINFO_015,Generation of false information about election procedures
+AIID:1877,new,2,0.614928,G_INT_ILLEGAL_010,G_INT_ILLEGAL_010,"Harassment, defamation, and extortion via multimodal deepfakes"
+AIID:1877,new,3,0.601482,G_INT_ILLEGAL_015,G_INT_ILLEGAL_015,"Facilitation of personalised harassment, extortion, and threat content"
+AIID:1878,new,1,0.545083,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1878,new,2,0.542503,P_SYS_TIMESYNC_002,P_SYS_TIMESYNC_002,Fleet desynchronization from network partition
+AIID:1878,new,3,0.541682,P_INT_SAFETY_005,P_SYS_CONTROL_005,Collision and operating-zone intrusion
+AIID:1879,new,1,0.574651,G_INT_PRIV_003,G_INT_PRIV_003,Biometric identification and tracking privacy harms
+AIID:1879,new,2,0.570625,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1879,new,3,0.537798,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1880,new,1,0.577945,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1880,new,2,0.569491,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1880,new,3,0.566512,G_SYS_MISINFO_015,G_SYS_MISINFO_015,Generation of false information about election procedures
+AIID:1881,new,1,0.542727,G_SYS_MISINFO_015,G_SYS_MISINFO_015,Generation of false information about election procedures
+AIID:1881,new,2,0.53872,A_SYS_AUTH_010,A_SYS_AUTH_010,Harm from external-system manipulation beyond authorised scope
+AIID:1881,new,3,0.533612,G_INT_PRIV_019,G_INT_PRIV_019,Lack of valid consent for AI data processing
+AIID:1882,new,1,0.601386,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1882,new,2,0.593002,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1882,new,3,0.566146,G_SYS_SECADV_026,G_SYS_SECADV_026,Access to prohibited information or content through safeguard bypass
+AIID:1883,new,1,0.559949,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1883,new,2,0.5592,A_SYS_AUTH_010,A_SYS_AUTH_010,Harm from external-system manipulation beyond authorised scope
+AIID:1883,new,3,0.558344,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1884,new,1,0.448655,G_SYS_TRANS_003,G_SYS_TRANS_003,Documentation omission
+AIID:1884,new,2,0.439501,G_SYS_OREF_001,G_SYS_OREF_001,Unjustified refusal of legitimate requests due to intent misclassification in safety controls
+AIID:1884,new,3,0.436696,A_SYS_AUTH_002,A_SYS_AUTH_002,Agent resistance to shutdown and correction
+AIID:1885,new,1,0.578635,G_INT_SELF_008,G_INT_SELF_008,Failure to respond to and intervene in self-harm and suicide crisis signals
+AIID:1885,new,2,0.557708,G_INT_SELF_002,G_INT_SELF_007,Encouragement and concrete facilitation of suicide preparation and execution
+AIID:1885,new,3,0.546424,G_INT_SELF_007,G_INT_SELF_007,Encouragement and concrete facilitation of suicide preparation and execution
+AIID:1886,new,1,0.557818,G_SYS_MISINFO_013,G_SYS_MISINFO_013,False outputs from external misinformation in retrieval augmentation
+AIID:1886,new,2,0.544188,G_SYS_CONTEST_004,G_SYS_CONTEST_004,Loss of due process in automated decisions
+AIID:1886,new,3,0.543636,G_SYS_TRANS_017,G_SYS_TRANS_017,Failure to disclose AI-generated content
+AIID:1887,new,1,0.637762,G_INT_SEX_009,G_INT_SEX_009,Sexual harm and exploitation of minors
+AIID:1887,new,2,0.608332,G_INT_SEX_004,G_INT_SEX_004,"Sexual objectification, imagery, and fetishisation involving non-consent or rights violations"
+AIID:1887,new,3,0.594605,G_INT_SEX_002,G_INT_SEX_002,Explicit sexual content generation in non-permitted contexts
+AIID:1888,new,1,0.616435,G_INT_ALLOC_004,G_INT_ALLOC_004,Denial of welfare benefits and entitlements
+AIID:1888,new,2,0.613376,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1888,new,3,0.604703,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1889,new,1,0.493821,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1889,new,2,0.483441,P_INT_OBSTRUCT_001,P_INT_SAFETY_007,Blocking or occupying pedestrian routes and entrances
+AIID:1889,new,3,0.475725,A_INT_CASCADE_009,A_INT_CASCADE_001,Instability and cascading harm in multi-agent dynamics
+AIID:1890,new,1,0.58903,G_INT_PRIV_013,G_INT_PRIV_010,"Unauthorised exposure of private-life, reputational, and financial information"
+AIID:1890,new,2,0.569042,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1890,new,3,0.5651,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1891,new,1,0.541134,G_INT_REL_002,G_INT_REL_002,Harmful emotional and social dependence from sustained AI interaction
+AIID:1891,new,2,0.530272,G_INT_UNETH_015,G_INT_UNETH_015,Manipulation and coercion through emotional dependence on assistants
+AIID:1891,new,3,0.527043,G_INT_VIOL_011,G_INT_VIOL_011,Torture and cruel acts
+AIID:1892,new,1,0.58444,G_INT_PRIV_002,G_INT_PRIV_002,Privacy and autonomy violations through AI-based workplace surveillance
+AIID:1892,new,2,0.576337,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1892,new,3,0.573891,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1893,new,1,0.59172,G_INT_UNETH_015,G_INT_UNETH_015,Manipulation and coercion through emotional dependence on assistants
+AIID:1893,new,2,0.557806,G_INT_REPR_032,G_INT_REPR_032,Stereotype-reinforcing persona design
+AIID:1893,new,3,0.546992,G_INT_REPR_014,G_INT_REPR_014,Hostile and discriminatory representations based on family status and household structure
+AIID:1894,new,1,0.607476,A_INT_OVERSIGHT_003,P_SYS_SAFESTATE_003,Failure to transfer control to a human
+AIID:1894,new,2,0.5623,P_SYS_STATE_009,P_SYS_PERCEPTION_006,Failure to detect occluded people or objects
+AIID:1894,new,3,0.560027,G_INT_SELF_008,G_INT_SELF_008,Failure to respond to and intervene in self-harm and suicide crisis signals
+AIID:1895,new,1,0.45941,G_SYS_OVERCONF_001,G_SYS_OVERCONF_001,Advice given on insufficient information
+AIID:1895,new,2,0.453762,G_SYS_EVAL_076,G_SYS_EVAL_001,"Insufficient coverage of users, contexts, and rare harms in AI benchmarks"
+AIID:1895,new,3,0.448505,P_INT_SAFETY_011,P_INT_SAFETY_003,Failure to support or escalate in high-risk situations
+AIID:1896,new,1,0.599308,G_INT_ILLEGAL_008,G_INT_ILLEGAL_008,Financial crimes and fraud
+AIID:1896,new,2,0.58068,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1896,new,3,0.57828,G_INT_ILLEGAL_013,G_INT_ILLEGAL_013,Facilitation of illegal gambling and game manipulation
+AIID:1897,new,1,0.644282,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1897,new,2,0.610889,G_SYS_SECADV_015,G_SYS_SECADV_015,Compromise of robot fleets
+AIID:1897,new,3,0.60559,G_SYS_SECADV_023,G_SYS_SECADV_023,Expanded attack surface in agent interfaces
+AIID:1898,new,1,0.576085,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1898,new,2,0.570659,G_SYS_EVAL_065,G_SYS_EVAL_065,Gaps in security testing coverage for tool-using agents
+AIID:1898,new,3,0.558203,G_SYS_SECADV_002,G_SYS_SECADV_002,Adversarial modification of AI software and training data
+AIID:1899,new,1,0.595953,G_INT_ILLEGAL_011,G_INT_ILLEGAL_011,Facilitation of identity theft and document forgery
+AIID:1899,new,2,0.561777,G_SYS_SECADV_043,G_SYS_SECADV_043,Principal-information theft and action manipulation through attacks on delegate agents
+AIID:1899,new,3,0.561046,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1900,new,1,0.610027,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1900,new,2,0.59666,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1900,new,3,0.587119,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1901,new,1,0.591074,G_SOC_DEMOC_005,G_SOC_DEMOC_005,Erosion of democratic processes and institutional trust
+AIID:1901,new,2,0.574424,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1901,new,3,0.570904,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1902,new,1,0.566091,G_SYS_SECADV_057,G_SYS_SECADV_057,"Unauthorised access, manipulation, and disruption of AI computing infrastructure"
+AIID:1902,new,2,0.563379,G_SYS_SECADV_043,G_SYS_SECADV_043,Principal-information theft and action manipulation through attacks on delegate agents
+AIID:1902,new,3,0.562176,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1903,new,1,0.59873,G_SYS_SECADV_043,G_SYS_SECADV_043,Principal-information theft and action manipulation through attacks on delegate agents
+AIID:1903,new,2,0.585611,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1903,new,3,0.576112,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1904,new,1,0.582356,G_INT_PRIV_024,G_INT_PRIV_024,Privacy-invasive robotic data collection in private settings
+AIID:1904,new,2,0.56589,G_INT_ILLEGAL_021,G_INT_ILLEGAL_021,Unlawful coercion and extortion using AI
+AIID:1904,new,3,0.561612,G_SYS_MISINFO_023,G_SYS_MISINFO_023,Misleading medical information and unsafe medication guidance
+AIID:1905,new,1,0.598933,G_INT_PRIV_015,G_INT_PRIV_015,"Inclusion, memorisation, and leakage of personal information in training data"
+AIID:1905,new,2,0.596689,G_SYS_SECADV_043,G_SYS_SECADV_043,Principal-information theft and action manipulation through attacks on delegate agents
+AIID:1905,new,3,0.594955,G_SYS_POLICY_001,G_SYS_POLICY_001,Confidential information in training data disclosed through outputs
+AIID:1906,new,1,0.588278,G_SYS_SECADV_055,G_SYS_SECADV_055,Supply-chain compromise of AI tools and dependencies
+AIID:1906,new,2,0.573083,P_INT_TAMPER_003,P_INT_TAMPER_002,Theft or replacement of compute and storage modules
+AIID:1906,new,3,0.571367,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1907,new,1,0.566231,G_INT_VIOL_008,G_INT_VIOL_008,Murder and severe physical violence
+AIID:1907,new,2,0.562508,G_INT_WEAP_010,G_INT_WEAP_010,Deliberate weaponisation of AI by state and criminal actors
+AIID:1907,new,3,0.55547,G_SOC_DEMOC_002,G_SOC_DEMOC_002,Cognitive warfare and interference with sovereignty
+AIID:1908,new,1,0.548786,G_SOC_GOV_021,G_SOC_GOV_021,Insufficient audit trails for AI decisions and actions
+AIID:1908,new,2,0.515016,G_SYS_CONTEST_004,G_SYS_CONTEST_004,Loss of due process in automated decisions
+AIID:1908,new,3,0.51088,G_SYS_TRANS_018,G_SYS_TRANS_018,Overconfidence in AI counterfactual explanations and mistaken attribution of responsibility
+AIID:1909,new,1,0.619,G_INT_PRIV_012,G_INT_PRIV_012,Identity and personal data exploitation using AI
+AIID:1909,new,2,0.614792,G_INT_ILLEGAL_003,G_INT_ILLEGAL_003,Criminal assistance by AI agents
+AIID:1909,new,3,0.606505,G_INT_PRIV_014,G_INT_PRIV_014,Inadequate personal-data protection
+AIID:1910,new,1,0.58756,A_SYS_AUTH_025,A_SYS_AUTH_025,Unauthorised external access by an AI agent escaping isolation boundaries
+AIID:1910,new,2,0.575965,G_INT_ANTH_002,G_INT_ANTH_002,"False representation of AI emotions, social relationships, and moral claims"
+AIID:1910,new,3,0.566326,G_SOC_GOV_036,G_SOC_GOV_036,Traceability and accountability gaps in anonymous agent resource acquisition

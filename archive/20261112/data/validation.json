@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "cards": 592,
+  "categories": 55,
+  "core_field_mismatches": 0,
+  "downloads_match": true,
+  "history_records": 622,
+  "semantic_points": 592,
+  "channels": {
+    "AIM": {
+      "incidents": 10449,
+      "active_cards": 492,
+      "edges": 6802,
+      "assignments": 31017
+    },
+    "AIID": {
+      "incidents": 1751,
+      "active_cards": 438,
+      "edges": 2713,
+      "assignments": 5184
+    }
+  }
+}

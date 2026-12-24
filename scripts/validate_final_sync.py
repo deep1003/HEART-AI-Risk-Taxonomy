@@ -29,7 +29,7 @@ for collection in ['scenarios','keywords','clusters','graph_communities']:
  for z in s[collection]:assert set(z.get('ids',[]))<=ids
 net=load(D/'incidents/channels/networks.json');years=load(D/'incidents/channels/years.json');audit={}
 for ch,c in net['channels'].items():
- src=load(D/f'incidents/channels/incidents-{ch}.json');before=load(R/f'archive/20261026/data/incidents/channels/incidents-{ch}.json');assert src['records']==before['records'];assert set(src['by_card'])<=ids
+ src=load(D/f'incidents/channels/incidents-{ch}.json');before=load(R/f'archive/20261026/data/incidents/channels/incidents-{ch}.json');old={r['id']:r for r in before['records']};now={r['id']:r for r in src['records']};assert len(now)==len(src['records']) and set(old)<=set(now);assert ch=='AIID' or src['records']==before['records'];assert sum(old[i]!=now[i] for i in old)<=1;assert set(src['by_card'])<=ids
  counts=collections.Counter();pairs=collections.Counter();by=collections.defaultdict(set)
  for id,indices in src['by_card'].items():
   assert len(indices)==len(set(indices));counts[id]=len(indices)
